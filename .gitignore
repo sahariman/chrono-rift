@@ -1,0 +1,17 @@
+# Compiled binaries (built by `make`)
+arbiter/arbiter
+asp/asp
+hip/hip
+
+# Object files
+*.o
+*.obj
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Build artifacts
+*.out
+*.log
